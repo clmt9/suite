@@ -48,8 +48,9 @@ struct ContentView: View {
                         VStack(alignment: .leading, spacing: 12) {
                             Text("Durée de session").font(.headline)
                             Picker("Durée", selection: $selectedDuration) {
-                                ForEach(durations, id: \.1) { item in
-                                    Text(item.0).tag(item.1)
+                                ForEach(durations.indices, id: \.self) { index in
+    Text(durations[index].0).tag(durations[index].1)
+}
                                 }
                             }
                             .pickerStyle(.menu)
