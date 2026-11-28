@@ -1,0 +1,27 @@
+
+name: FocusLock
+
+options:
+  bundleIdPrefix: com.clmt9
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  FocusLock:
+    type: application
+    platform: iOS
+    sources:
+      - FocusLockApp.swift
+      - ContentView.swift
+      - FocusLockManager.swift
+      - FocusSchedule.swift
+      - FocusScheduleStore.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.clmt9.focuslock
+        PRODUCT_NAME: FocusLock
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: FocusLock
+        CODE_SIGN_ENTITLEMENTS: FocusLock.entitlements
