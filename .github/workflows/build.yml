@@ -1,0 +1,23 @@
+
+name: Build FocusLock
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - name: Télécharger le code
+        uses: actions/checkout@v4
+
+      - name: Vérifier la version de Xcode
+        run: xcodebuild -version
+
+      - name: Vérifier les fichiers Swift
+        run: |
+          ls -la
+          find . -name "*.swift"
